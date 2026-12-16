@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-grafa-navy: #07131E;
+  --color-grafa-navy-deep: #050E17;
+  --color-grafa-green: #0F996A;
+  --color-grafa-green-hover: #0C835A;
+  --color-grafa-mint: #10B981;
+
+  --font-display: "Golos Text", system-ui, -apple-system, sans-serif;
+  --font-sans: "Golos Text", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0F172A;
+    background-color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04";
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.022em;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0F996A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Тёмно-синий градиент первого экрана 1 в 1 с макетом Варианта 2 */
+.bg-grafa-hero {
+  background:
+    radial-gradient(540px 420px at 67% 46%, rgba(15, 153, 106, 0.22) 0%, rgba(7, 19, 30, 0) 72%),
+    radial-gradient(460px 360px at 20% 25%, rgba(18, 49, 79, 0.35) 0%, rgba(7, 19, 30, 0) 72%),
+    linear-gradient(180deg, #06111B 0%, #071420 65%, #06121C 100%);
+}
+
+/* Кнопки 1 в 1 с макетом Варианта 2 */
+.btn-grafa-green {
+  background-color: #0F996A;
+  color: #FFFFFF;
+  border: 1px solid transparent;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.btn-grafa-green:hover {
+  background-color: #0D865D;
+}
+
+.btn-grafa-green:active {
+  transform: scale(0.99);
+}
+
+.btn-grafa-dark-outline {
+  background-color: rgba(255, 255, 255, 0.02);
+  color: #D8E3EE;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.btn-grafa-dark-outline:hover {
+  background-color: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.48);
+  color: #FFFFFF;
+}
+
+.btn-grafa-light-outline {
+  background-color: #FFFFFF;
+  color: #0F172A;
+  border: 1px solid #D5DFE9;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.btn-grafa-light-outline:hover {
+  background-color: #F8FAFC;
+  border-color: #0F996A;
+  color: #0C835A;
+}
+
+/* Светлые карточки рабочего пространства под шапкой/героем */
+.card-light {
+  background-color: #FFFFFF;
+  border: 1px solid #E5ECF3;
+  box-shadow: 0 8px 28px -16px rgba(7, 19, 30, 0.08);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.card-light-interactive:hover {
+  border-color: rgba(15, 153, 106, 0.45);
+  box-shadow: 0 14px 34px -16px rgba(7, 19, 30, 0.14);
+  transform: translateY(-2px);
+}
+
+.card-light-featured {
+  background-color: #FFFFFF;
+  border: 1.5px solid #0F996A;
+  box-shadow: 0 18px 42px -18px rgba(15, 153, 106, 0.22);
+}
+
+/* Поля ввода на светлом фоне */
+.input-light {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #0F172A;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.input-light::placeholder {
+  color: #94A3B8;
+}
+
+.input-light:focus {
+  outline: none;
+  border-color: #0F996A;
+  box-shadow: 0 0 0 3px rgba(15, 153, 106, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

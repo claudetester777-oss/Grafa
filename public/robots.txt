@@ -1,0 +1,64 @@
+# Robots.txt — Программа «Графа» (Автоматизация документов Word и PDF из Excel)
+# Открыто для поисковых систем (Яндекс, Google, Bing, Mail.ru) и ИИ-поисковиков
+
+User-agent: *
+Allow: /
+
+# Яндекс и Рунет
+User-agent: Yandex
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: YandexImages
+Allow: /
+
+User-agent: YandexAdditional
+Allow: /
+
+User-agent: Mail.RU_Bot
+Allow: /
+
+# Google, Bing и Google AI
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Поисковые ИИ-агенты (ChatGPT, Perplexity, Claude, Apple, DuckDuckGo)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: __SITE_ORIGIN__/sitemap.xml
